@@ -12,7 +12,11 @@ public class Problem13 {
      * @return 각 요소에 2를 곱한 새 Queue
      */
     public static Queue<Integer> doubleEach(Queue<Integer> numbers) {
-        // 여기에 코드 작성
-        return new LinkedList<>();
+        return new LinkedList<>(
+                numbers.stream()
+                        .map(number -> number * 2)
+                        .toList()
+        );
     }
+
 }
