@@ -9,12 +9,23 @@ build/
 .idea/jarRepositories.xml
 .idea/compiler.xml
 .idea/libraries/
+.idea/misc.xml
+.idea/workspace.xml
+.idea/uiDesigner.xml
+.idea/vcs.xml
+.idea/material_theme_project_new.xml
+.idea/git_toolbox_prj.xml
 *.iws
 *.iml
 *.ipr
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
+
+# Extra IntelliJ-related configs
+gradle.xml
+aws.xml
+.name
 
 ### Eclipse ###
 .apt_generated
